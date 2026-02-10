@@ -1,0 +1,1 @@
+char *sumstr(char *str1, char *str2, char *res);
